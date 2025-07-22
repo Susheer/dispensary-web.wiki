@@ -1,3 +1,5 @@
+<pre>
+<code>
 /clinic-app
   /backend
     /data
@@ -7,3 +9,5 @@
     server.js
   /frontend
     (Next.js + Tailwind + SaaS UI)
+</code>
+</pre>
